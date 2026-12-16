@@ -1,0 +1,22 @@
+{
+  "titulo": "Lambe do rio que passava aqui",
+  "material": "lambe biodegradável",
+  "unidades": 24,
+  "duracao_h": 6,
+  "publico_estimado": 900,
+  "pontos": [
+    {"nome": "Praça da Matriz", "x": 0.0, "y": 0.0},
+    {"nome": "Mercado Municipal", "x": 0.6, "y": 0.3},
+    {"nome": "Ponte Velha", "x": 1.4, "y": 0.5},
+    {"nome": "Beco das Flores", "x": 1.9, "y": 1.1},
+    {"nome": "Praça da Matriz", "x": 2.2, "y": 1.8}
+  ],
+  "permissoes": {
+    "autorizacao_local": true,
+    "sem_dano": true,
+    "passagem_livre": true,
+    "sem_publicidade": true,
+    "retirada_combinada": true,
+    "registro_respeitoso": false
+  }
+}
