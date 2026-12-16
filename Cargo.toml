@@ -1,0 +1,18 @@
+[package]
+name = "ara893"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 893 Arte Urbana — intervenções efêmeras na cidade, local em Rust, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara893"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara893"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
